@@ -932,6 +932,12 @@
             "u": 0.35,
             "pitch": -18,
             "arrivalU": 0.35
+          },
+          {
+            "target": "hq-500",
+            "u": 0.85,
+            "pitch": -18,
+            "arrivalU": 0.85
           }
         ],
         "publishedAt": "2026-11-20",
@@ -1024,7 +1030,14 @@
           "Bridge",
           "Planting"
         ],
-        "links": [],
+        "links": [
+          {
+            "target": "hq-498",
+            "u": 0.25,
+            "pitch": -18,
+            "arrivalU": 0.49
+          }
+        ],
         "publishedAt": "2026-11-20",
         "mediaPublishedAt": "2026-11-20"
       },
@@ -1041,7 +1054,14 @@
         "spaceTypes": [
           "Planting"
         ],
-        "links": [],
+        "links": [
+          {
+            "target": "hq-496",
+            "u": 0.99,
+            "pitch": -18,
+            "arrivalU": 0.75
+          }
+        ],
         "publishedAt": "2026-11-20",
         "mediaPublishedAt": "2026-11-20"
       },
@@ -1058,7 +1078,14 @@
         "spaceTypes": [
           "Grove"
         ],
-        "links": [],
+        "links": [
+          {
+            "target": "hq-501",
+            "u": 0.35,
+            "pitch": -18,
+            "arrivalU": 0.35
+          }
+        ],
         "publishedAt": "2026-11-20",
         "mediaPublishedAt": "2026-11-20"
       },
@@ -1075,7 +1102,14 @@
         "spaceTypes": [
           "Grove"
         ],
-        "links": [],
+        "links": [
+          {
+            "target": "hq-506",
+            "u": 0.8,
+            "pitch": -18,
+            "arrivalU": 0.68
+          }
+        ],
         "publishedAt": "2026-11-20",
         "mediaPublishedAt": "2026-11-20"
       },
@@ -1093,7 +1127,14 @@
           "Grove",
           "Planting"
         ],
-        "links": [],
+        "links": [
+          {
+            "target": "hq-505",
+            "u": 0.18,
+            "pitch": -18,
+            "arrivalU": 0.3
+          }
+        ],
         "publishedAt": "2026-11-20",
         "mediaPublishedAt": "2026-11-20"
       }
@@ -1180,7 +1221,7 @@
         "panorama": "/assets/tours/pano-sz-510.jpg",
         "preview": "/assets/tours/preview-sz-510.jpg",
         "thumb": "/assets/tours/thumb-sz-510.jpg",
-        "initialU": 0.578,
+        "initialU": 0.078,
         "spaceTypes": [
           "Grove",
           "Planting"
@@ -1188,8 +1229,8 @@
         "links": [
           {
             "target": "sz-513",
-            "u": 0.578,
-            "arrivalU": 0.645
+            "u": 0.078,
+            "arrivalU": 0.145
           }
         ],
         "publishedAt": "2026-11-20",
@@ -1219,8 +1260,8 @@
           },
           {
             "target": "sz-510",
-            "u": 0.145,
-            "arrivalU": 0.078
+            "u": 0.645,
+            "arrivalU": 0.578
           },
           {
             "target": "sz-516",

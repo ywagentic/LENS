@@ -43,7 +43,8 @@ assert.equal(panoramaOnly.length,2);
 assert.deepEqual(panoramaOnly.map(p=>p.panoramas.length).sort((a,b)=>a-b),[6,9]);
 const mixed=panoramaOnly.find(p=>p.panoramas.some(v=>v.links?.length));
 assert.equal(fullsiteModeCount(mixed,'panoramas'),9,'Total panorama availability includes points outside the linked route');
-assert.equal(mixed.panoramas.filter(v=>v.links?.length).length,3);
+assert.equal(mixed.panoramas.filter(v=>v.links?.length).length,8);
+assert.equal(mixed.panoramas.filter(v=>!v.links?.length).length,1,'An unlinked viewpoint remains available independently');
 
 lensSetLocale('en');
 function render(project){return renderToStaticMarkup(React.createElement(App,{initialProjects:[project],initialPath:projectPath(project),freezeCatalogue:true}));}
