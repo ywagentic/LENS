@@ -1148,7 +1148,7 @@
         "panorama": "/assets/tours/pano-sz-507.jpg",
         "preview": "/assets/tours/preview-sz-507.jpg",
         "thumb": "/assets/tours/thumb-sz-507.jpg",
-        "initialU": 0.27,
+        "initialU": 0.5,
         "spaceTypes": [
           "Plaza",
           "Grove",
@@ -1156,7 +1156,18 @@
           "Bridge",
           "Planting"
         ],
-        "links": [],
+        "links": [
+          {
+            "target": "sz-513",
+            "u": 0.5,
+            "arrivalU": 0.44
+          },
+          {
+            "target": "sz-514",
+            "u": 0.89,
+            "arrivalU": 0.535
+          }
+        ],
         "publishedAt": "2026-11-20",
         "mediaPublishedAt": "2026-11-20"
       },
@@ -1169,12 +1180,18 @@
         "panorama": "/assets/tours/pano-sz-510.jpg",
         "preview": "/assets/tours/preview-sz-510.jpg",
         "thumb": "/assets/tours/thumb-sz-510.jpg",
-        "initialU": 0.61,
+        "initialU": 0.578,
         "spaceTypes": [
           "Grove",
           "Planting"
         ],
-        "links": [],
+        "links": [
+          {
+            "target": "sz-513",
+            "u": 0.578,
+            "arrivalU": 0.645
+          }
+        ],
         "publishedAt": "2026-11-20",
         "mediaPublishedAt": "2026-11-20"
       },
@@ -1187,14 +1204,30 @@
         "panorama": "/assets/tours/pano-sz-513.jpg",
         "preview": "/assets/tours/preview-sz-513.jpg",
         "thumb": "/assets/tours/thumb-sz-513.jpg",
-        "initialU": 0.27,
+        "initialU": 0.535,
         "spaceTypes": [
           "Grove",
           "Planting",
           "Bridge",
           "Topography"
         ],
-        "links": [],
+        "links": [
+          {
+            "target": "sz-507",
+            "u": 0.94,
+            "arrivalU": 0.0
+          },
+          {
+            "target": "sz-510",
+            "u": 0.145,
+            "arrivalU": 0.078
+          },
+          {
+            "target": "sz-516",
+            "u": 0.535,
+            "arrivalU": 0.595
+          }
+        ],
         "publishedAt": "2026-11-20",
         "mediaPublishedAt": "2026-11-20"
       },
@@ -1207,14 +1240,20 @@
         "panorama": "/assets/tours/pano-sz-514.jpg",
         "preview": "/assets/tours/preview-sz-514.jpg",
         "thumb": "/assets/tours/thumb-sz-514.jpg",
-        "initialU": 0.27,
+        "initialU": 0.035,
         "spaceTypes": [
           "Plaza",
           "Grove",
           "Seating",
           "Planting"
         ],
-        "links": [],
+        "links": [
+          {
+            "target": "sz-507",
+            "u": 0.035,
+            "arrivalU": 0.39
+          }
+        ],
         "publishedAt": "2026-11-20",
         "mediaPublishedAt": "2026-11-20"
       },
@@ -1227,13 +1266,24 @@
         "panorama": "/assets/tours/pano-sz-516.jpg",
         "preview": "/assets/tours/preview-sz-516.jpg",
         "thumb": "/assets/tours/thumb-sz-516.jpg",
-        "initialU": 0.57,
+        "initialU": 0.555,
         "spaceTypes": [
           "Topography",
           "Planting",
           "Bridge"
         ],
-        "links": [],
+        "links": [
+          {
+            "target": "sz-513",
+            "u": 0.095,
+            "arrivalU": 0.035
+          },
+          {
+            "target": "sz-517",
+            "u": 0.555,
+            "arrivalU": 0.44
+          }
+        ],
         "publishedAt": "2026-11-20",
         "mediaPublishedAt": "2026-11-20"
       },
@@ -1252,7 +1302,13 @@
           "Planting",
           "Topography"
         ],
-        "links": [],
+        "links": [
+          {
+            "target": "sz-516",
+            "u": 0.94,
+            "arrivalU": 0.055
+          }
+        ],
         "publishedAt": "2026-11-20",
         "mediaPublishedAt": "2026-11-20"
       }
