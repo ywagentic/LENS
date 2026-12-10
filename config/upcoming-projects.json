@@ -452,9 +452,9 @@
           },
           {
             "target": "pdx-443",
-            "u": 0.39,
+            "u": 0.44,
             "pitch": -18,
-            "arrivalU": 0.65
+            "arrivalU": 0.47
           }
         ],
         "publishedAt": "2026-12-10",
@@ -508,9 +508,9 @@
           },
           {
             "target": "pdx-441",
-            "u": 0.15,
+            "u": 0.97,
             "pitch": -18,
-            "arrivalU": 0.89
+            "arrivalU": 0.94
           }
         ],
         "publishedAt": "2026-12-10",
@@ -1837,10 +1837,11 @@
         ],
         "links": [
           {
-            "target": "fc-758",
-            "u": 0.26,
+            "target": "fc-757",
+            "u": 0.27,
             "pitch": -18,
-            "arrivalU": 0.37
+            "distance": 4.5,
+            "arrivalU": 0.22
           }
         ],
         "publishedAt": "2026-12-10",
@@ -1862,10 +1863,18 @@
         ],
         "links": [
           {
-            "target": "fc-758",
-            "u": 0.21,
+            "target": "fc-754",
+            "u": 0.72,
             "pitch": -18,
-            "arrivalU": 0.26
+            "distance": 4.5,
+            "arrivalU": 0.77
+          },
+          {
+            "target": "fc-758",
+            "u": 0.055,
+            "pitch": -18,
+            "distance": 4.5,
+            "arrivalU": 0.6
           }
         ],
         "publishedAt": "2026-12-10",
@@ -1887,22 +1896,18 @@
         ],
         "links": [
           {
-            "target": "fc-754",
-            "u": 0.87,
-            "pitch": -18,
-            "arrivalU": 0.76
-          },
-          {
             "target": "fc-757",
-            "u": 0.76,
+            "u": 0.94,
             "pitch": -18,
-            "arrivalU": 0.71
+            "distance": 4.5,
+            "arrivalU": 0.72
           },
           {
             "target": "fc-759",
-            "u": 0.42,
+            "u": 0.52,
             "pitch": -18,
-            "arrivalU": 0.72
+            "distance": 3.2,
+            "arrivalU": 0.44
           }
         ],
         "publishedAt": "2026-12-10",
@@ -1925,15 +1930,17 @@
         "links": [
           {
             "target": "fc-758",
-            "u": 0.22,
+            "u": 0.1,
             "pitch": -18,
-            "arrivalU": 0.92
+            "distance": 3.2,
+            "arrivalU": 0.125
           },
           {
             "target": "fc-766",
-            "u": 0.3,
+            "u": 0.435,
             "pitch": -18,
-            "arrivalU": 0.46
+            "distance": 3.2,
+            "arrivalU": 0.375
           }
         ],
         "publishedAt": "2026-12-10",
@@ -1956,9 +1963,10 @@
         "links": [
           {
             "target": "fc-759",
-            "u": 0.96,
+            "u": 0.8,
             "pitch": -18,
-            "arrivalU": 0.8
+            "distance": 2.3,
+            "arrivalU": 0.94
           }
         ],
         "publishedAt": "2026-12-10",
