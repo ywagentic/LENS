@@ -49,13 +49,13 @@ const last = rows(projects).at(-1);
 assert.equal(last[1],published.length);
 assert.equal(last[2],published.reduce((n,p)=>n+projectViews(p).length,0));
 assert.equal(published.reduce((n,p)=>n+p.captures.length,0),33,'The active video inventory excludes the two withdrawn still-derived Freeway videos');
-assert.equal(last[1],18,'2.00 includes two panorama-only projects');
+assert.equal(last[1],22,'The published catalogue includes the four new panorama projects');
 const retiredIds=new Set(['ReEQnDtwA0U','YZU4gVDYe24']);
 const retiredCodes=new Set(['0801-02','0801-03']);
 for(const project of published)for(const view of [...project.captures,...(project.panoramas||[])]){assert(!retiredIds.has(view.vrId),'Withdrawn videos must not remain active');assert(!retiredCodes.has(view.code),'Withdrawn points are not converted to active panoramas in this release');}
 assert.equal(published.find(p=>Number(p.id)===16).captures.length,1,'Freeway Park retains its one real video');
-assert.equal(last[2],48,'Active View totals exclude the two withdrawn still-derived videos and deduplicate Love’s shared source points');
+assert.equal(last[2],72,'Active View totals exclude the two withdrawn still-derived videos and deduplicate Love’s shared source points');
 assert(html.includes(`→ ${last[1]} (`),'Projects growth chart must end at the displayed catalogue total');
 assert(html.includes(`→ ${last[2]} (`),'Views growth chart must end at the unique physical View total');
-assert(/>48<\/div>\s*<div[^>]*>Views<\/div>/.test(html),'About must show 48 active Views, not the video-only count');
-console.log('PASS: unique physical View history covers paired media, new/later panorama points, replacements, original dates, upcoming exclusions, validation and the 18-project/48-active-View endpoint.');
+assert(/>72<\/div>\s*<div[^>]*>Views<\/div>/.test(html),'About must show 72 active Views, not the video-only count');
+console.log('PASS: unique physical View history covers paired media, new/later panorama points, replacements, original dates, upcoming exclusions, validation and the 22-project/72-active-View endpoint.');

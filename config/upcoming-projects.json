@@ -373,18 +373,18 @@
     "types": [
       "Public Building"
     ],
-    "vrType": "360° Video",
+    "vrType": "360° Panorama",
     "vrTypes": [
-      "360° Video"
+      "360° Panorama"
     ],
     "vrId": "",
     "captures": [],
-    "visible": "2",
+    "visible": "1",
     "area": "Approx. 92,900 m² (main terminal expansion)",
     "thumb": "/assets/projects/portland-airport-main-terminal.jpg",
     "thumbIllustration": true,
     "featured": false,
-    "dateCollected": "",
+    "dateCollected": "Spring 2026",
     "coordinates": "45.58926,-122.59375",
     "tags": [
       "Urban",
@@ -401,7 +401,123 @@
         "url": "https://www.flypdx.com/Newsroom/the-local-est-airport-yet-the-new-pdx-starts-opening-aug-14"
       }
     ],
-    "description": "Portland International Airport’s reconstructed main terminal is organized beneath an undulating mass-timber roof. Skylights, interior planting and a pre-security market hall introduce daylight and places to pause within the airport’s public circulation spaces. The main hall opened in 2024, with the remaining reconstruction completed in 2026."
+    "description": "Portland International Airport’s reconstructed main terminal is organized beneath an undulating mass-timber roof. Skylights, interior planting and a pre-security market hall introduce daylight and places to pause within the airport’s public circulation spaces. The main hall opened in 2024 as part of the terminal reconstruction.",
+    "publishedAt": "2026-12-10",
+    "panoramaCollection": "default",
+    "panoramas": [
+      {
+        "id": "pdx-439",
+        "code": "1102-01",
+        "name": "Timber seating steps",
+        "park": "pdx",
+        "capturedAt": "2026-03-14",
+        "panorama": "/assets/tours/pano-pdx-439.jpg",
+        "preview": "/assets/tours/preview-pdx-439.jpg",
+        "thumb": "/assets/tours/thumb-pdx-439.jpg",
+        "initialU": 0.52,
+        "spaceTypes": [
+          "Topography",
+          "Seating"
+        ],
+        "links": [
+          {
+            "target": "pdx-441",
+            "u": 0.52,
+            "pitch": -18,
+            "arrivalU": 0.11
+          }
+        ],
+        "publishedAt": "2026-12-10",
+        "mediaPublishedAt": "2026-12-10"
+      },
+      {
+        "id": "pdx-441",
+        "code": "1102-02",
+        "name": "Lower hall",
+        "park": "pdx",
+        "capturedAt": "2026-03-14",
+        "panorama": "/assets/tours/pano-pdx-441.jpg",
+        "preview": "/assets/tours/preview-pdx-441.jpg",
+        "thumb": "/assets/tours/thumb-pdx-441.jpg",
+        "initialU": 0.61,
+        "spaceTypes": [
+          "Planting"
+        ],
+        "links": [
+          {
+            "target": "pdx-439",
+            "u": 0.61,
+            "pitch": -18,
+            "arrivalU": 0.02
+          },
+          {
+            "target": "pdx-443",
+            "u": 0.39,
+            "pitch": -18,
+            "arrivalU": 0.65
+          }
+        ],
+        "publishedAt": "2026-12-10",
+        "mediaPublishedAt": "2026-12-10"
+      },
+      {
+        "id": "pdx-442",
+        "code": "1102-03",
+        "name": "Indoor grove",
+        "park": "pdx",
+        "capturedAt": "2026-03-14",
+        "panorama": "/assets/tours/pano-pdx-442.jpg",
+        "preview": "/assets/tours/preview-pdx-442.jpg",
+        "thumb": "/assets/tours/thumb-pdx-442.jpg",
+        "initialU": 0.58,
+        "spaceTypes": [
+          "Grove",
+          "Planting"
+        ],
+        "links": [
+          {
+            "target": "pdx-443",
+            "u": 0.86,
+            "pitch": -18,
+            "arrivalU": 0.41
+          }
+        ],
+        "publishedAt": "2026-12-10",
+        "mediaPublishedAt": "2026-12-10"
+      },
+      {
+        "id": "pdx-443",
+        "code": "1102-04",
+        "name": "Market hall",
+        "park": "pdx",
+        "capturedAt": "2026-03-14",
+        "panorama": "/assets/tours/pano-pdx-443.jpg",
+        "preview": "/assets/tours/preview-pdx-443.jpg",
+        "thumb": "/assets/tours/thumb-pdx-443.jpg",
+        "initialU": 0.65,
+        "spaceTypes": [
+          "Grove",
+          "Planting"
+        ],
+        "links": [
+          {
+            "target": "pdx-442",
+            "u": 0.91,
+            "pitch": -18,
+            "arrivalU": 0.36
+          },
+          {
+            "target": "pdx-441",
+            "u": 0.15,
+            "pitch": -18,
+            "arrivalU": 0.89
+          }
+        ],
+        "publishedAt": "2026-12-10",
+        "mediaPublishedAt": "2026-12-10"
+      }
+    ],
+    "slug": "portland-airport-main-terminal"
   },
   {
     "id": 16,
@@ -1373,5 +1489,727 @@
     ],
     "coordinates": "31.306656,120.623356",
     "locationPrecision": "approximate site"
+  },
+  {
+    "id": 13,
+    "slug": "pettygrove-park",
+    "captures": [],
+    "thumb": "/assets/projects/pettygrove-park.jpg",
+    "thumbIllustration": true,
+    "featured": false,
+    "visible": "1",
+    "vrTypes": [
+      "360° Panorama"
+    ],
+    "vrType": "360° Panorama",
+    "vrId": "",
+    "dateCollected": "Spring 2026",
+    "publishedAt": "2026-12-10",
+    "panoramaCollection": "default",
+    "title": "Pettygrove Park",
+    "location": "Portland, Oregon, USA",
+    "designer": "Lawrence Halprin and Associates",
+    "year": 1966,
+    "types": [
+      "Urban Park"
+    ],
+    "tags": [
+      "Urban",
+      "Planting",
+      "Hardscape"
+    ],
+    "area": "1.17 acres (approx. 4,735 m²)",
+    "description": "Pettygrove Park is part of Portland’s Open Space Sequence. Grassy mounds, a grove and curved seating organize its paths and small gathering spaces around The Dreamer.",
+    "links": [
+      {
+        "label": "Portland Parks",
+        "url": "https://www.portland.gov/parks/pettygrove-park"
+      },
+      {
+        "label": "Halprin Landscape Conservancy",
+        "url": "https://www.halprinconservancy.org/history"
+      }
+    ],
+    "panoramas": [
+      {
+        "id": "pg-502",
+        "code": "1103-01",
+        "name": "Mound-side curved bench",
+        "park": "pg",
+        "capturedAt": "2026-03-15",
+        "panorama": "/assets/tours/pano-pg-502.jpg",
+        "preview": "/assets/tours/preview-pg-502.jpg",
+        "thumb": "/assets/tours/thumb-pg-502.jpg",
+        "initialU": 0.5,
+        "spaceTypes": [
+          "Grove",
+          "Topography",
+          "Seating",
+          "Seated view"
+        ],
+        "links": [
+          {
+            "target": "pg-507",
+            "u": 0.89,
+            "pitch": -18,
+            "arrivalU": 0.48
+          }
+        ],
+        "publishedAt": "2026-12-10",
+        "mediaPublishedAt": "2026-12-10",
+        "height": "Seated"
+      },
+      {
+        "id": "pg-507",
+        "code": "1103-02",
+        "name": "Mounded grove path",
+        "park": "pg",
+        "capturedAt": "2026-03-15",
+        "panorama": "/assets/tours/pano-pg-507.jpg",
+        "preview": "/assets/tours/preview-pg-507.jpg",
+        "thumb": "/assets/tours/thumb-pg-507.jpg",
+        "initialU": 0.36,
+        "spaceTypes": [
+          "Grove",
+          "Topography"
+        ],
+        "links": [
+          {
+            "target": "pg-502",
+            "u": 0.98,
+            "pitch": -18,
+            "arrivalU": 0.39
+          },
+          {
+            "target": "pg-511",
+            "u": 0.37,
+            "pitch": -18,
+            "arrivalU": 0.275
+          }
+        ],
+        "publishedAt": "2026-12-10",
+        "mediaPublishedAt": "2026-12-10"
+      },
+      {
+        "id": "pg-511",
+        "code": "1103-03",
+        "name": "Curved bench and drinking fountain",
+        "park": "pg",
+        "capturedAt": "2026-03-15",
+        "panorama": "/assets/tours/pano-pg-511.jpg",
+        "preview": "/assets/tours/preview-pg-511.jpg",
+        "thumb": "/assets/tours/thumb-pg-511.jpg",
+        "initialU": 0.2,
+        "spaceTypes": [
+          "Grove",
+          "Seating",
+          "Seated view"
+        ],
+        "links": [
+          {
+            "target": "pg-507",
+            "u": 0.775,
+            "pitch": -18,
+            "arrivalU": 0.87
+          },
+          {
+            "target": "pg-519",
+            "u": 0.195,
+            "pitch": -18,
+            "arrivalU": 0.325
+          }
+        ],
+        "publishedAt": "2026-12-10",
+        "mediaPublishedAt": "2026-12-10",
+        "height": "Seated"
+      },
+      {
+        "id": "pg-513",
+        "code": "1103-04",
+        "name": "Curved steps and lawn mound",
+        "park": "pg",
+        "capturedAt": "2026-03-15",
+        "panorama": "/assets/tours/pano-pg-513.jpg",
+        "preview": "/assets/tours/preview-pg-513.jpg",
+        "thumb": "/assets/tours/thumb-pg-513.jpg",
+        "initialU": 0.68,
+        "spaceTypes": [
+          "Topography"
+        ],
+        "links": [
+          {
+            "target": "pg-522",
+            "u": 0.7,
+            "pitch": -18,
+            "arrivalU": 0.16
+          },
+          {
+            "target": "pg-515",
+            "u": 0.32,
+            "pitch": -18,
+            "arrivalU": 0.35
+          },
+          {
+            "target": "pg-519",
+            "u": 0.565,
+            "pitch": -18,
+            "arrivalU": 0.45
+          }
+        ],
+        "publishedAt": "2026-12-10",
+        "mediaPublishedAt": "2026-12-10"
+      },
+      {
+        "id": "pg-515",
+        "code": "1103-05",
+        "name": "Stone seating walls",
+        "park": "pg",
+        "capturedAt": "2026-03-15",
+        "panorama": "/assets/tours/pano-pg-515.jpg",
+        "preview": "/assets/tours/preview-pg-515.jpg",
+        "thumb": "/assets/tours/thumb-pg-515.jpg",
+        "initialU": 0.86,
+        "spaceTypes": [
+          "Wall",
+          "Seating"
+        ],
+        "links": [
+          {
+            "target": "pg-513",
+            "u": 0.85,
+            "pitch": -18,
+            "arrivalU": 0.82
+          }
+        ],
+        "publishedAt": "2026-12-10",
+        "mediaPublishedAt": "2026-12-10"
+      },
+      {
+        "id": "pg-519",
+        "code": "1103-06",
+        "name": "The Dreamer",
+        "park": "pg",
+        "capturedAt": "2026-03-15",
+        "panorama": "/assets/tours/pano-pg-519.jpg",
+        "preview": "/assets/tours/preview-pg-519.jpg",
+        "thumb": "/assets/tours/thumb-pg-519.jpg",
+        "initialU": 0.54,
+        "spaceTypes": [
+          "Sculpture"
+        ],
+        "links": [
+          {
+            "target": "pg-511",
+            "u": 0.825,
+            "pitch": -18,
+            "arrivalU": 0.695
+          },
+          {
+            "target": "pg-520",
+            "u": 0.545,
+            "pitch": -18,
+            "arrivalU": 0.545
+          },
+          {
+            "target": "pg-513",
+            "u": 0.95,
+            "pitch": -18,
+            "arrivalU": 0.065
+          }
+        ],
+        "publishedAt": "2026-12-10",
+        "mediaPublishedAt": "2026-12-10"
+      },
+      {
+        "id": "pg-520",
+        "code": "1103-07",
+        "name": "Sculpture-side curved bench",
+        "park": "pg",
+        "capturedAt": "2026-03-15",
+        "panorama": "/assets/tours/pano-pg-520.jpg",
+        "preview": "/assets/tours/preview-pg-520.jpg",
+        "thumb": "/assets/tours/thumb-pg-520.jpg",
+        "initialU": 0.06,
+        "spaceTypes": [
+          "Sculpture",
+          "Seating",
+          "Grove",
+          "Seated view"
+        ],
+        "links": [
+          {
+            "target": "pg-519",
+            "u": 0.045,
+            "pitch": -18,
+            "arrivalU": 0.045
+          }
+        ],
+        "publishedAt": "2026-12-10",
+        "mediaPublishedAt": "2026-12-10",
+        "height": "Seated"
+      },
+      {
+        "id": "pg-522",
+        "code": "1103-08",
+        "name": "Lawn mound overlook",
+        "park": "pg",
+        "capturedAt": "2026-03-15",
+        "panorama": "/assets/tours/pano-pg-522.jpg",
+        "preview": "/assets/tours/preview-pg-522.jpg",
+        "thumb": "/assets/tours/thumb-pg-522.jpg",
+        "initialU": 0.66,
+        "spaceTypes": [
+          "Topography",
+          "Overlook",
+          "Grove"
+        ],
+        "links": [
+          {
+            "target": "pg-513",
+            "u": 0.66,
+            "pitch": -18,
+            "arrivalU": 0.2
+          }
+        ],
+        "publishedAt": "2026-12-10",
+        "mediaPublishedAt": "2026-12-10",
+        "height": "Standing"
+      }
+    ],
+    "coordinates": "45.510968,-122.679001"
+  },
+  {
+    "id": 37,
+    "slug": "seattle-federal-courthouse-plaza",
+    "captures": [],
+    "thumb": "/assets/projects/seattle-federal-courthouse-plaza.jpg",
+    "thumbIllustration": true,
+    "featured": false,
+    "visible": "1",
+    "vrTypes": [
+      "360° Panorama"
+    ],
+    "vrType": "360° Panorama",
+    "vrId": "",
+    "dateCollected": "Spring 2026",
+    "publishedAt": "2026-12-10",
+    "panoramaCollection": "default",
+    "title": "Seattle Federal Courthouse Plaza",
+    "location": "Seattle, Washington, USA",
+    "designer": "Peter Walker and Partners",
+    "year": 2004,
+    "types": [
+      "Plaza",
+      "Public Building"
+    ],
+    "tags": [
+      "Urban",
+      "Water",
+      "Planting"
+    ],
+    "area": "1 acre (approx. 4,047 m²; plaza only)",
+    "description": "Birch groves, cascading pools and stepped seating form the public plaza outside Seattle’s United States Courthouse. A circular lawn and the Pillar Arc sculpture occupy its sunken southern area.",
+    "links": [
+      {
+        "label": "PWP",
+        "url": "https://www.pwpla.com/projects/seattle-federal-court"
+      },
+      {
+        "label": "GSA",
+        "url": "https://www.gsa.gov/system/files/Seattle.pdf"
+      }
+    ],
+    "panoramas": [
+      {
+        "id": "fc-754",
+        "code": "0804-01",
+        "name": "Circular lawn and Pillar Arc",
+        "park": "fc",
+        "capturedAt": "2026-03-18",
+        "panorama": "/assets/tours/pano-fc-754.jpg",
+        "preview": "/assets/tours/preview-fc-754.jpg",
+        "thumb": "/assets/tours/thumb-fc-754.jpg",
+        "initialU": 0.53,
+        "spaceTypes": [
+          "Grove",
+          "Topography",
+          "Sculpture"
+        ],
+        "links": [
+          {
+            "target": "fc-758",
+            "u": 0.26,
+            "pitch": -18,
+            "arrivalU": 0.37
+          }
+        ],
+        "publishedAt": "2026-12-10",
+        "mediaPublishedAt": "2026-12-10"
+      },
+      {
+        "id": "fc-757",
+        "code": "0804-02",
+        "name": "Birch grove",
+        "park": "fc",
+        "capturedAt": "2026-03-18",
+        "panorama": "/assets/tours/pano-fc-757.jpg",
+        "preview": "/assets/tours/preview-fc-757.jpg",
+        "thumb": "/assets/tours/thumb-fc-757.jpg",
+        "initialU": 0.5,
+        "spaceTypes": [
+          "Grove",
+          "Planting"
+        ],
+        "links": [
+          {
+            "target": "fc-758",
+            "u": 0.21,
+            "pitch": -18,
+            "arrivalU": 0.26
+          }
+        ],
+        "publishedAt": "2026-12-10",
+        "mediaPublishedAt": "2026-12-10"
+      },
+      {
+        "id": "fc-758",
+        "code": "0804-03",
+        "name": "Birch grove and fountain",
+        "park": "fc",
+        "capturedAt": "2026-03-18",
+        "panorama": "/assets/tours/pano-fc-758.jpg",
+        "preview": "/assets/tours/preview-fc-758.jpg",
+        "thumb": "/assets/tours/thumb-fc-758.jpg",
+        "initialU": 0.32,
+        "spaceTypes": [
+          "Grove",
+          "Water Feature"
+        ],
+        "links": [
+          {
+            "target": "fc-754",
+            "u": 0.87,
+            "pitch": -18,
+            "arrivalU": 0.76
+          },
+          {
+            "target": "fc-757",
+            "u": 0.76,
+            "pitch": -18,
+            "arrivalU": 0.71
+          },
+          {
+            "target": "fc-759",
+            "u": 0.42,
+            "pitch": -18,
+            "arrivalU": 0.72
+          }
+        ],
+        "publishedAt": "2026-12-10",
+        "mediaPublishedAt": "2026-12-10"
+      },
+      {
+        "id": "fc-759",
+        "code": "0804-04",
+        "name": "Fountain seating",
+        "park": "fc",
+        "capturedAt": "2026-03-18",
+        "panorama": "/assets/tours/pano-fc-759.jpg",
+        "preview": "/assets/tours/preview-fc-759.jpg",
+        "thumb": "/assets/tours/thumb-fc-759.jpg",
+        "initialU": 0.61,
+        "spaceTypes": [
+          "Water Feature",
+          "Seating"
+        ],
+        "links": [
+          {
+            "target": "fc-758",
+            "u": 0.22,
+            "pitch": -18,
+            "arrivalU": 0.92
+          },
+          {
+            "target": "fc-766",
+            "u": 0.3,
+            "pitch": -18,
+            "arrivalU": 0.46
+          }
+        ],
+        "publishedAt": "2026-12-10",
+        "mediaPublishedAt": "2026-12-10"
+      },
+      {
+        "id": "fc-766",
+        "code": "0804-05",
+        "name": "Planted entrance steps",
+        "park": "fc",
+        "capturedAt": "2026-03-18",
+        "panorama": "/assets/tours/pano-fc-766.jpg",
+        "preview": "/assets/tours/preview-fc-766.jpg",
+        "thumb": "/assets/tours/thumb-fc-766.jpg",
+        "initialU": 0.37,
+        "spaceTypes": [
+          "Topography",
+          "Planting"
+        ],
+        "links": [
+          {
+            "target": "fc-759",
+            "u": 0.96,
+            "pitch": -18,
+            "arrivalU": 0.8
+          }
+        ],
+        "publishedAt": "2026-12-10",
+        "mediaPublishedAt": "2026-12-10"
+      }
+    ],
+    "coordinates": "47.61504,-122.33649"
+  },
+  {
+    "id": 38,
+    "slug": "urban-triangle-park",
+    "captures": [],
+    "thumb": "/assets/projects/urban-triangle-park.jpg",
+    "thumbIllustration": true,
+    "featured": false,
+    "visible": "1",
+    "vrTypes": [
+      "360° Panorama"
+    ],
+    "vrType": "360° Panorama",
+    "vrId": "",
+    "dateCollected": "Spring 2026",
+    "publishedAt": "2026-12-10",
+    "panoramaCollection": "default",
+    "title": "Urban Triangle Park",
+    "location": "Seattle, Washington, USA",
+    "designer": "Site Workshop",
+    "year": 2019,
+    "types": [
+      "Pocket Park"
+    ],
+    "tags": [
+      "Urban",
+      "Planting"
+    ],
+    "area": "8,722 sq ft (approx. 810 m²; city parcel)",
+    "description": "Urban Triangle Park is a small public park at Westlake Avenue and Lenora Street in Seattle. Curved concrete edges define a lawn, planted terraces and a play area with a timber playhouse and blue posts.",
+    "links": [
+      {
+        "label": "Seattle Parks",
+        "url": "https://seattle.gov/parks/parks/urban-triangle-park"
+      },
+      {
+        "label": "Site Workshop",
+        "url": "https://www.siteworkshop.net/urban-triangle-park"
+      }
+    ],
+    "panoramas": [
+      {
+        "id": "ut-770",
+        "code": "0805-01",
+        "name": "Curved planter seating",
+        "park": "ut",
+        "capturedAt": "2026-03-18",
+        "panorama": "/assets/tours/pano-ut-770.jpg",
+        "preview": "/assets/tours/preview-ut-770.jpg",
+        "thumb": "/assets/tours/thumb-ut-770.jpg",
+        "initialU": 0.94,
+        "spaceTypes": [
+          "Seating",
+          "Planting"
+        ],
+        "links": [
+          {
+            "target": "ut-771",
+            "u": 0.94,
+            "pitch": -18,
+            "arrivalU": 0.535
+          }
+        ],
+        "publishedAt": "2026-12-10",
+        "mediaPublishedAt": "2026-12-10"
+      },
+      {
+        "id": "ut-771",
+        "code": "0805-02",
+        "name": "Playground terrace",
+        "park": "ut",
+        "capturedAt": "2026-03-18",
+        "panorama": "/assets/tours/pano-ut-771.jpg",
+        "preview": "/assets/tours/preview-ut-771.jpg",
+        "thumb": "/assets/tours/thumb-ut-771.jpg",
+        "initialU": 0.52,
+        "spaceTypes": [
+          "Play",
+          "Seating"
+        ],
+        "links": [
+          {
+            "target": "ut-770",
+            "u": 0.035,
+            "pitch": -18,
+            "arrivalU": 0.44
+          },
+          {
+            "target": "ut-773",
+            "u": 0.51,
+            "pitch": -18,
+            "arrivalU": 0.365
+          },
+          {
+            "target": "ut-781",
+            "u": 0.8,
+            "pitch": -18,
+            "arrivalU": 0.035
+          }
+        ],
+        "publishedAt": "2026-12-10",
+        "mediaPublishedAt": "2026-12-10"
+      },
+      {
+        "id": "ut-773",
+        "code": "0805-03",
+        "name": "Blue play posts",
+        "park": "ut",
+        "capturedAt": "2026-03-18",
+        "panorama": "/assets/tours/pano-ut-773.jpg",
+        "preview": "/assets/tours/preview-ut-773.jpg",
+        "thumb": "/assets/tours/thumb-ut-773.jpg",
+        "initialU": 0.44,
+        "spaceTypes": [
+          "Play"
+        ],
+        "links": [
+          {
+            "target": "ut-771",
+            "u": 0.865,
+            "pitch": -18,
+            "arrivalU": 0.01
+          },
+          {
+            "target": "ut-775",
+            "u": 0.43,
+            "pitch": -18,
+            "arrivalU": 0.39,
+            "distance": 2.4
+          }
+        ],
+        "publishedAt": "2026-12-10",
+        "mediaPublishedAt": "2026-12-10"
+      },
+      {
+        "id": "ut-775",
+        "code": "0805-04",
+        "name": "Playhouse and climbing net",
+        "park": "ut",
+        "capturedAt": "2026-03-18",
+        "panorama": "/assets/tours/pano-ut-775.jpg",
+        "preview": "/assets/tours/preview-ut-775.jpg",
+        "thumb": "/assets/tours/thumb-ut-775.jpg",
+        "initialU": 0.65,
+        "spaceTypes": [
+          "Play"
+        ],
+        "links": [
+          {
+            "target": "ut-773",
+            "u": 0.89,
+            "pitch": -18,
+            "arrivalU": 0.93
+          }
+        ],
+        "publishedAt": "2026-12-10",
+        "mediaPublishedAt": "2026-12-10"
+      },
+      {
+        "id": "ut-779",
+        "code": "0805-05",
+        "name": "Lawn and terraced edges",
+        "park": "ut",
+        "capturedAt": "2026-03-18",
+        "panorama": "/assets/tours/pano-ut-779.jpg",
+        "preview": "/assets/tours/preview-ut-779.jpg",
+        "thumb": "/assets/tours/thumb-ut-779.jpg",
+        "initialU": 0.38,
+        "spaceTypes": [
+          "Topography"
+        ],
+        "links": [
+          {
+            "target": "ut-781",
+            "u": 0.49,
+            "pitch": -18,
+            "arrivalU": 0.32
+          }
+        ],
+        "publishedAt": "2026-12-10",
+        "mediaPublishedAt": "2026-12-10"
+      },
+      {
+        "id": "ut-781",
+        "code": "0805-06",
+        "name": "Planted stair landing",
+        "park": "ut",
+        "capturedAt": "2026-03-18",
+        "panorama": "/assets/tours/pano-ut-781.jpg",
+        "preview": "/assets/tours/preview-ut-781.jpg",
+        "thumb": "/assets/tours/thumb-ut-781.jpg",
+        "initialU": 0.52,
+        "spaceTypes": [
+          "Topography",
+          "Planting"
+        ],
+        "links": [
+          {
+            "target": "ut-779",
+            "u": 0.82,
+            "pitch": -18,
+            "arrivalU": 0.99
+          },
+          {
+            "target": "ut-784",
+            "u": 0.04,
+            "pitch": -18,
+            "arrivalU": 0.13
+          },
+          {
+            "target": "ut-771",
+            "u": 0.535,
+            "pitch": -18,
+            "arrivalU": 0.4
+          }
+        ],
+        "publishedAt": "2026-12-10",
+        "mediaPublishedAt": "2026-12-10"
+      },
+      {
+        "id": "ut-784",
+        "code": "0805-07",
+        "name": "Planted street edge",
+        "park": "ut",
+        "capturedAt": "2026-03-18",
+        "panorama": "/assets/tours/pano-ut-784.jpg",
+        "preview": "/assets/tours/preview-ut-784.jpg",
+        "thumb": "/assets/tours/thumb-ut-784.jpg",
+        "initialU": 0.78,
+        "spaceTypes": [
+          "Planting"
+        ],
+        "links": [
+          {
+            "target": "ut-781",
+            "u": 0.63,
+            "pitch": -18,
+            "arrivalU": 0.54
+          }
+        ],
+        "publishedAt": "2026-12-10",
+        "mediaPublishedAt": "2026-12-10"
+      }
+    ],
+    "coordinates": "47.616867,-122.337848"
   }
 ]

@@ -170,7 +170,8 @@
         panel.addEventListener('click',select);node.append(panel);world.append(node);continue;
       }
       const radians=AFRAME.THREE.MathUtils.degToRad(degrees(link.u));
-      const position=new AFRAME.THREE.Vector3(Math.sin(radians)*4.5,-1.4,-Math.cos(radians)*4.5);
+      const distance=Number.isFinite(link.distance)?Math.max(1.5,Math.min(12,link.distance)):4.5;
+      const position=new AFRAME.THREE.Vector3(Math.sin(radians)*distance,-1.4,-Math.cos(radians)*distance);
       const node=document.createElement('a-entity');node.setAttribute('position',`${position.x} ${position.y} ${position.z}`);
       const disk=document.createElement('a-circle');disk.classList.add('nav-hit');disk.setAttribute('radius','.44');disk.setAttribute('rotation','-90 0 0');disk.setAttribute('material','shader:flat; color:#183c29; opacity:.78; side:double');
       const ring=document.createElement('a-ring');ring.setAttribute('radius-inner','.33');ring.setAttribute('radius-outer','.385');ring.setAttribute('rotation','-90 0 0');ring.setAttribute('position','0 .012 0');ring.setAttribute('material','shader:flat; color:#ffffff; side:double');

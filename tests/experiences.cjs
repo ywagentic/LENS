@@ -7,10 +7,10 @@ const {App,normalizeProjects,isPublished,projectPath,projectViews,fullsiteModeCo
 const html=fs.readFileSync('dist/about/index.html','utf8');
 const projects=JSON.parse(html.match(/id="catalogue-data" type="application\/json">([\s\S]*?)<\/script>/)[1]);
 const published=projects.filter(isPublished);
-assert.equal(published.length,18);
-assert.equal(published.reduce((n,p)=>n+projectViews(p).length,0),48);
+assert.equal(published.length,22);
+assert.equal(published.reduce((n,p)=>n+projectViews(p).length,0),72);
 assert.equal(published.reduce((n,p)=>n+p.captures.length,0),33);
-assert.equal(published.reduce((n,p)=>n+(p.panoramas||[]).length,0),17);
+assert.equal(published.reduce((n,p)=>n+(p.panoramas||[]).length,0),41);
 const retiredIds=new Set(['ReEQnDtwA0U','YZU4gVDYe24']),retiredCodes=new Set(['0801-02','0801-03']);
 for(const p of published)for(const v of [...p.captures,...(p.panoramas||[])]){assert(!retiredIds.has(v.vrId),'Retired still-derived videos must not be available');assert(!retiredCodes.has(v.code),'Retired points must not become active panorama substitutes');}
 const freeway=published.find(p=>Number(p.id)===16);
@@ -39,9 +39,9 @@ for(const point of love.panoramas){
  assert.equal(point.publishedAt,recording.publishedAt||love.publishedAt);
 }
 const panoramaOnly=published.filter(p=>!p.captures.length&&p.panoramas?.length);
-assert.equal(panoramaOnly.length,2);
-assert.deepEqual(panoramaOnly.map(p=>p.panoramas.length).sort((a,b)=>a-b),[6,9]);
-const mixed=panoramaOnly.find(p=>p.panoramas.some(v=>v.links?.length));
+assert.equal(panoramaOnly.length,6);
+assert.deepEqual(panoramaOnly.map(p=>p.panoramas.length).sort((a,b)=>a-b),[4,5,6,7,8,9]);
+const mixed=panoramaOnly.find(p=>p.id===35);
 assert.equal(fullsiteModeCount(mixed,'panoramas'),9,'Total panorama availability includes points outside the linked route');
 assert.equal(mixed.panoramas.filter(v=>v.links?.length).length,8);
 assert.equal(mixed.panoramas.filter(v=>!v.links?.length).length,1,'An unlinked viewpoint remains available independently');
@@ -81,7 +81,7 @@ const assets=fs.readdirSync('dist/assets').filter(name=>name.endsWith('.js')).ma
 assert(!/Local preview does not transmit submissions|Local test version|Local panorama examples/.test(assets));
 assert(!/drafts\/experience-model|drafts\/aframe-tour-demo|127\.0\.0\.1:87(?:86|87|88|89|90|91)/.test(assets));
 assert(!fs.existsSync('dist/fullsite-assets/asymmetric-entry.html'),'Synthetic composite layout example must stay private');
-console.log('PASS: independent video/panorama inventories, 18/48/33/17 active totals, panorama-only normalization, mixed-route counts and four passive preview slots with one footer entry per mode.');
+console.log('PASS: independent video/panorama inventories, 22/72/33/41 active totals, panorama-only normalization, mixed-route counts and four passive preview slots with one footer entry per mode.');
 
 // Public experience previews must survive the actual build asset allowlist.
 const previewConfig=JSON.parse(fs.readFileSync('config/experience-previews.json','utf8'));
